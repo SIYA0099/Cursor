@@ -1,0 +1,36 @@
+SQL prompt:
+Write an SQL JOIN query for SQLite that combines the customers, orders, order_items, and products tables. The output should include: customer full name, order_id, order_date, product_id, product name, category, quantity, unit_price, and line_total. Sort by order_date DESC. Use the schema created in my e-commerce database.
+
+Python file prompt:
+Generate a Python script that:
+
+1. Connects to sqlite3 and creates a database named ecommerce.db.
+
+2. Manually creates tables with appropriate data types and foreign key constraints:
+
+   - customers(customer_id PRIMARY KEY, ...)
+
+   - products(product_id PRIMARY KEY, ...)
+
+   - orders(order_id PRIMARY KEY, customer_id REFERENCES customers(customer_id), ...)
+
+   - order_items(order_item_id PRIMARY KEY, order_id REFERENCES orders(order_id), product_id REFERENCES products(product_id), ...)
+
+   - reviews(review_id PRIMARY KEY, product_id REFERENCES products(product_id), customer_id REFERENCES customers(customer_id), ...)
+
+3. Reads the 5 CSV files using pandas.
+
+4. Inserts all CSV rows into their respective tables.
+
+5. Enables PRAGMA foreign_keys = ON.
+
+6. Prints "Done".
+
+Return the full Python script.
+
+Prompt for Generating files
+1. Generate synthetic e-commerce data as five CSV files (customers, products, orders, order_items, reviews) with the given referential integrity rules and show the CSV data.
+2. Add the five generated CSV files to the Cursor folder.
+3. Generate a Python script meeting the database/CSV requirements above and save it into the Cursor folder.
+4. Produce the SQL JOIN query described in the SQL prompt section.
+

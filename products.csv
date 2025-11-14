@@ -1,0 +1,12 @@
+product_id,name,category,unit_price,inventory_count
+P2001,Wireless Earbuds,Electronics,79.99,320
+P2002,Smartwatch Series 5,Electronics,229.00,145
+P2003,Bamboo Cutting Board,Home & Kitchen,34.50,210
+P2004,Organic Coffee Beans,Grocery,18.75,560
+P2005,Running Shoes,Apparel,115.00,90
+P2006,LED Desk Lamp,Home & Office,42.00,170
+P2007,Travel Backpack,Accessories,89.95,125
+P2008,Ceramic Mug Set,Home & Kitchen,24.00,260
+P2009,Fitness Tracker Band,Electronics,59.99,300
+P2010,Noise Cancelling Headphones,Electronics,299.00,80
+

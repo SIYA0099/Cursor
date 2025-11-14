@@ -1,0 +1,12 @@
+customer_id,first_name,last_name,email,signup_date,loyalty_tier
+C1001,Avery,Hill,avery.hill@example.com,2022-03-15,Gold
+C1002,Maria,Gonzalez,maria.gonzalez@example.com,2023-01-08,Silver
+C1003,Omar,Patel,omar.patel@example.com,2021-11-30,Platinum
+C1004,Harper,Chen,harper.chen@example.com,2024-05-21,Bronze
+C1005,Liam,Davis,liam.davis@example.com,2022-09-05,Silver
+C1006,Noah,Kim,noah.kim@example.com,2023-06-12,Gold
+C1007,Sophia,Ross,sophia.ross@example.com,2021-08-19,Gold
+C1008,Elena,Ramirez,elena.ramirez@example.com,2024-02-27,Bronze
+C1009,Caleb,Nguyen,caleb.nguyen@example.com,2022-12-14,Silver
+C1010,Isla,Stone,isla.stone@example.com,2023-09-03,Gold
+

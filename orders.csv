@@ -1,0 +1,12 @@
+order_id,customer_id,order_date,order_status,order_total,payment_method
+O3001,C1001,2024-09-18,Delivered,158.74,Credit Card
+O3002,C1005,2024-10-04,Shipped,89.95,PayPal
+O3003,C1002,2024-07-22,Delivered,299.00,Credit Card
+O3004,C1007,2024-11-09,Processing,203.49,Gift Card
+O3005,C1004,2024-08-15,Delivered,61.50,Debit Card
+O3006,C1009,2024-10-28,Delivered,177.99,Credit Card
+O3007,C1003,2024-06-05,Delivered,344.40,Credit Card
+O3008,C1008,2024-11-02,Shipped,133.50,PayPal
+O3009,C1010,2024-09-12,Delivered,207.99,Debit Card
+O3010,C1006,2024-10-19,Delivered,97.75,Credit Card
+

@@ -1,0 +1,12 @@
+review_id,customer_id,product_id,review_date,rating,review_text
+R5001,C1001,P2001,2024-10-01,5,"Great sound quality and comfortable fit."
+R5002,C1005,P2007,2024-10-12,4,"Plenty of space, zippers feel sturdy."
+R5003,C1002,P2010,2024-08-05,5,"Noise cancellation is impressive."
+R5004,C1007,P2002,2024-11-10,3,"Features are good but battery could last longer."
+R5005,C1004,P2003,2024-08-25,4,"Solid cutting board, easy to clean."
+R5006,C1009,P2006,2024-11-01,4,"Bright light with adjustable angles."
+R5007,C1003,P2005,2024-06-25,5,"Very comfortable running shoes."
+R5008,C1008,P2006,2024-11-07,5,"Perfect lamp for my home office."
+R5009,C1010,P2002,2024-09-20,4,"Nice design, wish it synced faster."
+R5010,C1006,P2001,2024-10-30,4,"Good value earbuds, battery life is fine."
+
